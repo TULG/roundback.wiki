@@ -2,25 +2,25 @@
 * MasterServer
   * Schedule backup jobs
     * Core Class objects needed 
-      *  BackupJobSchedule
-      * BackupJob
-      * BackupItem
-      * ClientEndpoint
-      * StorageEndpoint
+      * ~~BackupJobSchedule~~
+      * ~~BackupJob~~
+      * ~~BackupItem~~
+      * ~~ClientEndpoint~~
+      * ~~StorageEndpoint~~
     * Maintain db of backups and backup items
     * Authorization
       * Objects needed
-        * User
-        * Session
-    * Uuid tokens generated at auth
-    * Ability to check uuid token and time them out
+        * ~~User~~
+        * ~~Session~~
+      * Uuid tokens generated at auth
+      * Ability to check uuid token and time them out
   * Authentication
     * Name and pass pairs stored in the db
   * Permissions And metadata
 * StorageServer
   * Objects needed
     * Core
-      * Media
+      * ~~Media~~
   * Store backup items to virtual tape image
   * Authorization
 * ClientCli
@@ -31,13 +31,13 @@
   * Communicate with the master
 * Core (shared)
   * ~~NetIO~~
-  * BackupJobSchedule
-  * BackupJob
-  * BackupItem
-  * NetEnpoint
-    * ClientEndpoint
-    * StorageEndpoint
-    * MasterEndpoint
+  * ~~BackupJobSchedule~~
+  * ~~BackupJob~~
+  * ~~BackupItem~~
+  * ~~NetEnpoint~~
+    * ~~ClientEndpoint~~
+    * ~~StorageEndpoint~~
+    * ~~MasterEndpoint~~
 
 
 
